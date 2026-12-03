@@ -1,0 +1,7 @@
+source,external_id,url,title,text,published_at,collected_at,tags,metadata
+hackernews,101,https://news.ycombinator.com/item?id=101,Demo: Python AI pricing discussion,Example cost and privacy feedback.,2025-10-09T08:53:20+00:00,2026-12-03T00:20:45.471238+00:00,"[""ai"", ""python"", ""pricing"", ""security""]","{""score"": 12, ""comment_count"": 3}"
+hackernews,102,https://news.ycombinator.com/item?id=102,Demo: software quality review,,2025-10-09T08:55:00+00:00,2026-12-03T00:20:45.471094+00:00,"[""quality""]","{""score"": 3, ""comment_count"": 0}"
+python_rss,demo-1,https://example.org/python-security,Demo: Python security update,,2026-12-02T12:00:00+00:00,2026-12-03T00:20:45.471502+00:00,"[""python"", ""security""]",{}
+python_rss,demo-2,https://example.org/python-release,Demo: Python release news,,,2026-12-03T00:20:45.471561+00:00,"[""python""]",{}
+books_demo,https://books.toscrape.com/catalogue/demo-book_1/index.html,https://books.toscrape.com/catalogue/demo-book_1/index.html,Demo: Python Guide,,,2026-12-03T00:20:45.472344+00:00,"[""python""]","{""price_gbp"": ""19.99"", ""rating"": ""Four"", ""synthetic_catalog"": true}"
+books_demo,https://books.toscrape.com/catalogue/demo-book_2/index.html,https://books.toscrape.com/catalogue/demo-book_2/index.html,Demo: Data Quality,,,2026-12-03T00:20:45.472841+00:00,"[""quality""]","{""price_gbp"": ""25.00"", ""rating"": ""Five"", ""synthetic_catalog"": true}"

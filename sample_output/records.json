@@ -1,0 +1,98 @@
+[
+  {
+    "source": "hackernews",
+    "external_id": "101",
+    "url": "https://news.ycombinator.com/item?id=101",
+    "title": "Demo: Python AI pricing discussion",
+    "text": "Example cost and privacy feedback.",
+    "published_at": "2025-10-09T08:53:20+00:00",
+    "collected_at": "2026-12-03T00:20:45.471238+00:00",
+    "tags": [
+      "ai",
+      "python",
+      "pricing",
+      "security"
+    ],
+    "metadata": {
+      "score": 12,
+      "comment_count": 3
+    }
+  },
+  {
+    "source": "hackernews",
+    "external_id": "102",
+    "url": "https://news.ycombinator.com/item?id=102",
+    "title": "Demo: software quality review",
+    "text": "",
+    "published_at": "2025-10-09T08:55:00+00:00",
+    "collected_at": "2026-12-03T00:20:45.471094+00:00",
+    "tags": [
+      "quality"
+    ],
+    "metadata": {
+      "score": 3,
+      "comment_count": 0
+    }
+  },
+  {
+    "source": "python_rss",
+    "external_id": "demo-1",
+    "url": "https://example.org/python-security",
+    "title": "Demo: Python security update",
+    "text": "",
+    "published_at": "2026-12-02T12:00:00+00:00",
+    "collected_at": "2026-12-03T00:20:45.471502+00:00",
+    "tags": [
+      "python",
+      "security"
+    ],
+    "metadata": {}
+  },
+  {
+    "source": "python_rss",
+    "external_id": "demo-2",
+    "url": "https://example.org/python-release",
+    "title": "Demo: Python release news",
+    "text": "",
+    "published_at": null,
+    "collected_at": "2026-12-03T00:20:45.471561+00:00",
+    "tags": [
+      "python"
+    ],
+    "metadata": {}
+  },
+  {
+    "source": "books_demo",
+    "external_id": "https://books.toscrape.com/catalogue/demo-book_1/index.html",
+    "url": "https://books.toscrape.com/catalogue/demo-book_1/index.html",
+    "title": "Demo: Python Guide",
+    "text": "",
+    "published_at": null,
+    "collected_at": "2026-12-03T00:20:45.472344+00:00",
+    "tags": [
+      "python"
+    ],
+    "metadata": {
+      "price_gbp": "19.99",
+      "rating": "Four",
+      "synthetic_catalog": true
+    }
+  },
+  {
+    "source": "books_demo",
+    "external_id": "https://books.toscrape.com/catalogue/demo-book_2/index.html",
+    "url": "https://books.toscrape.com/catalogue/demo-book_2/index.html",
+    "title": "Demo: Data Quality",
+    "text": "",
+    "published_at": null,
+    "collected_at": "2026-12-03T00:20:45.472841+00:00",
+    "tags": [
+      "quality"
+    ],
+    "metadata": {
+      "price_gbp": "25.00",
+      "rating": "Five",
+      "synthetic_catalog": true
+    }
+  }
+]

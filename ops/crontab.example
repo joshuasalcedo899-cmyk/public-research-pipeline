@@ -1,0 +1,5 @@
+# Linux example: replace /opt/public-research with your deployment directory.
+# Configure cron mail delivery or an external alert receiver before relying on notifications.
+MAILTO=you@example.com
+0 2 * * * cd /opt/public-research && /usr/bin/flock -n /tmp/public-research.lock .venv/bin/python -m pipeline --out output >> output.log 2>&1 || echo 'Pipeline failed or overlapping; inspect output.log'
+0 */4 * * * cd /opt/public-research && .venv/bin/python ops/check_health.py output/health.json --max-age-hours 26

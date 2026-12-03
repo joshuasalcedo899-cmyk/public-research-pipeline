@@ -1,0 +1,21 @@
+{
+  "started_at": "2026-12-03T00:20:45.470381+00:00",
+  "mode": "fixture",
+  "sources": {
+    "hn": {
+      "status": "ok",
+      "records": 3
+    },
+    "rss": {
+      "status": "ok",
+      "records": 2
+    },
+    "books": {
+      "status": "ok",
+      "records": 2
+    }
+  },
+  "records": 6,
+  "status": "ok",
+  "finished_at": "2026-12-03T00:20:45.473284+00:00"
+}
