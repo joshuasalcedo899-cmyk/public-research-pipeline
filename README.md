@@ -95,7 +95,3 @@ On PowerShell, use `$env:POSTGRES_PASSWORD = 'your-password'` and `$env:DATABASE
 - No live-source collection, Docker/PostgreSQL connection, Scrapy crawl, browser execution or cron mail delivery verified here. All need testing before production or claiming proficiency.
 - This is a small prototype with keyword-based tags, not sentiment analysis. It does not yet do cross-source fuzzy matching, incremental checkpoints, comment traversal, distributed jobs, or source-specific retention/deletion workflows.
 - Avoid collecting unnecessary personal information; respect copyright, source permissions, retention requirements and deletion requests. No paid APIs are required by the demo. Any paid service must be approved before integration.
-
-## GitHub publication
-
-Review and understand the code first, run the offline tests yourself, then create a repository called `public-research-pipeline`. Publish the files with GitHub's upload UI or the commands in `APPLICATION_GUIDE.md`. Keep the disclosure that this is an AI-assisted demonstration. Do not claim prior client work or two years of Python if that is not true.
